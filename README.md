@@ -1,5 +1,7 @@
 # Sudoku Blitz — fast exact solver
 
+![Sudoku Blitz](docs/intro.png)
+
 A reusable, exact 9x9 Sudoku solver in one Python file (standard library
 only), built to the make.fun "Sudoku Blitz: Fastest Solver Wins" brief.
 Built and verified locally; not submitted to make.fun.
